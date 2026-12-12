@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101318">
+<title>MUSE — Intelligent Music Instrument</title>
+<style>
+:root{color-scheme:dark;--bg:#101318;--panel:#191e26;--panel2:#222a35;--line:#343e4c;--text:#f2f4f7;--muted:#9ba6b5;--accent:#8bd5c3;--gold:#e4bd78}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#263344 0%,var(--bg) 58%);color:var(--text);font:15px/1.45 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+button,input,select{font:inherit}button{cursor:pointer;color:inherit}.app{max-width:1180px;margin:auto;padding:22px 18px 40px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px}.brand{display:flex;align-items:center;gap:12px}.logo{width:42px;height:42px;border:1px solid #536575;border-radius:13px;display:grid;place-items:center;color:var(--accent);font-size:22px;background:linear-gradient(145deg,#283744,#151a22);box-shadow:0 8px 28px #0005}.brand h1{font-size:21px;letter-spacing:.18em;margin:0}.brand small{color:var(--muted);letter-spacing:.16em;font-size:9px}.status{font-size:12px;color:var(--accent);border:1px solid #426b65;border-radius:30px;padding:7px 11px}.tabs{display:flex;gap:7px;overflow:auto;margin:0 0 16px}.tab{border:1px solid var(--line);background:#171c24;padding:9px 16px;border-radius:10px;color:var(--muted);white-space:nowrap}.tab.active{background:#293b3b;border-color:#648d84;color:#eafff8}.hero{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:12px 0 16px}.hero h2{margin:0;font-size:clamp(22px,4vw,32px)}.hero p{margin:4px 0 0;color:var(--muted)}.pill{font-size:11px;color:var(--gold);border:1px solid #66553b;padding:6px 9px;border-radius:20px;white-space:nowrap}.panel{background:linear-gradient(145deg,#1d242e,#151a22);border:1px solid var(--line);border-radius:16px;padding:16px;box-shadow:0 14px 40px #0003}.section-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.section-title h3{margin:0;font-size:14px;letter-spacing:.1em;text-transform:uppercase}.muted{color:var(--muted);font-size:12px}.layout{display:grid;grid-template-columns:1.15fr .85fr;gap:14px}.knobs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.knobbox{text-align:center;background:#151a22;border:1px solid #2d3743;border-radius:12px;padding:12px 6px}.knob{width:68px;height:68px;margin:0 auto 8px;border-radius:50%;background:conic-gradient(from 220deg,var(--accent) 0 65%,#384451 65% 78%,#222a35 78%);padding:5px;position:relative}.knob:before{content:"";position:absolute;inset:5px;border-radius:50%;background:linear-gradient(145deg,#515c69,#1a2029);box-shadow:inset 0 2px 6px #0009,0 2px 4px #0008}.knob:after{content:"";position:absolute;width:3px;height:17px;border-radius:4px;background:#fff;top:7px;left:calc(50% - 1px);transform:rotate(25deg);transform-origin:50% 27px}.knobbox label{display:block;font-size:11px;color:var(--muted);margin-bottom:5px}.knobbox input{width:90%;accent-color:var(--accent)}.select{width:100%;background:#11161d;color:var(--text);border:1px solid var(--line);padding:9px;border-radius:8px}.controlrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:14px}.btn{border:1px solid #465565;background:#27313d;padding:10px 14px;border-radius:9px}.btn.primary{background:#386b61;border-color:#65978b;color:#f2fffb}.btn:active{transform:translateY(1px)}.keyboard-panel{margin-top:14px}.keyboard{display:flex;position:relative;height:172px;overflow:hidden;border-radius:9px;background:#0d1117;border:1px solid #46515e;touch-action:pan-y;user-select:none}.key{position:relative;flex:1;background:linear-gradient(#fff,#d8dce1);border:1px solid #9aa2ac;border-radius:0 0 5px 5px;color:#303741;display:flex;align-items:end;justify-content:center;padding-bottom:9px;font-size:10px;min-width:0}.key.black{position:absolute;z-index:2;top:0;height:61%;width:7.1%;background:linear-gradient(#48515d,#10151c);border:1px solid #080b10;border-radius:0 0 4px 4px;color:#c5ccd5;box-shadow:0 4px 5px #0008}.key.down{background:linear-gradient(#bce9dc,#78b8a7)}.key.black.down{background:linear-gradient(#8bd5c3,#3c7469)}.ai-box{display:flex;flex-direction:column;gap:10px}.ai-box textarea{width:100%;min-height:84px;resize:vertical;background:#11161d;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:11px}.suggestion{background:#141a21;border:1px solid #34424d;border-radius:10px;padding:12px;color:#dce7e8;min-height:58px}.chordrow{display:flex;gap:7px;flex-wrap:wrap}.chord{background:#273c3a;border:1px solid #52766e;border-radius:8px;padding:8px 10px;font-weight:600}.footer{margin-top:16px;text-align:center;color:#7f8a98;font-size:11px}.hidden{display:none}@media(max-width:760px){.app{padding:16px 12px 30px}.layout{grid-template-columns:1fr}.knobs{grid-template-columns:repeat(2,minmax(0,1fr))}.keyboard{height:150px}.status{font-size:10px}.hero{align-items:start;flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div class="brand"><div class="logo">♫</div><div><h1>MUSE</h1><small>INTELLIGENT MUSIC INSTRUMENT</small></div></div>
+    <div class="status" id="audioStatus">● AUDIO READY</div>
+  </header>
+  <nav class="tabs"><button class="tab active" data-tab="play">PLAY</button><button class="tab" data-tab="create">CREATE</button><button class="tab" data-tab="ai">AI STUDIO</button><button class="tab" data-tab="live">LIVE</button></nav>
+  <div class="hero"><div><h2>Make something musical.</h2><p>Spela. Forma ljudet. Följ inspirationen.</p></div><span class="pill">PROTOTYPE 0.1</span></div>
+
+  <section id="playView">
+    <div class="layout">
+      <div class="panel">
+        <div class="section-title"><h3>Sound engine</h3><span class="muted">POLYSYNTH</span></div>
+        <div class="knobs">
+          <div class="knobbox"><div class="knob"></div><label for="cutoff">FILTER</label><input id="cutoff" type="range" min="180" max="9000" value="4200"></div>
+          <div class="knobbox"><div class="knob"></div><label for="attack">ATTACK</label><input id="attack" type="range" min="0.005" max="1.5" step=".005" value=".03"></div>
+          <div class="knobbox"><div class="knob"></div><label for="release">RELEASE</label><input id="release" type="range" min=".05" max="2.5" step=".01" value=".35"></div>
+          <div class="knobbox"><div class="knob"></div><label for="volume">VOLUME</label><input id="volume" type="range" min="0" max=".8" step=".01" value=".24"></div>
+        </div>
+        <div class="controlrow"><label class="muted" for="wave">WAVEFORM</label><select class="select" id="wave" style="max-width:170px"><option value="sawtooth">Saw</option><option value="triangle">Triangle</option><option value="square">Square</option><option value="sine">Sine</option></select><button class="btn" id="octDown">− Oct</button><span id="octave" class="muted">OCTAVE 3</span><button class="btn" id="octUp">+ Oct</button></div>
+      </div>
+      <div class="panel ai-box">
+        <div class="section-title"><h3>Musical brain</h3><span class="muted">LOCAL DEMO</span></div>
+        <p class="muted">Skriv en musikalisk idé. I den här första prototypen ger MUSE enkla startförslag – AI-kopplingen bygger vi senare.</p>
+        <textarea id="idea" placeholder="Exempel: Ge mig en varm soul-ackordföljd i C-dur..."></textarea>
+        <button class="btn primary" id="develop">Develop my idea ↗</button>
+        <div class="suggestion" id="suggestion">Dina musikaliska förslag visas här.</div>
+        <div class="chordrow"><button class="chord" data-chord="C">C</button><button class="chord" data-chord="Am">Am</button><button class="chord" data-chord="F">F</button><button class="chord" data-chord="G">G</button></div>
+      </div>
+    </div>
+    <div class="panel keyboard-panel">
+      <div class="section-title"><h3>Play keyboard</h3><span class="muted">TRYCK ELLER ANVÄND DITT MIDI-KLAVIATUR SENARE</span></div>
+      <div class="keyboard" id="keyboard" aria-label="Virtuellt klaviatur"></div>
+      <div class="controlrow"><button class="btn primary" id="startAudio">Start audio</button><span class="muted">Ljud startar när du trycker på en tangent.</span></div>
+    </div>
+  </section>
+  <section id="createView" class="panel hidden"><div class="section-title"><h3>Create</h3><span class="muted">IDEA WORKSPACE</span></div><p>Här bygger vi senare sequencer, inspelning, ljudbanker och export till WAV/MIDI.</p></section>
+  <section id="aiView" class="panel hidden"><div class="section-title"><h3>AI Studio</h3><span class="muted">COMING NEXT</span></div><p>Här kommer MUSE kunna analysera ackord, föreslå harmonier, skapa basgångar och hjälpa dig utveckla arrangemang. Den här prototypen är ännu inte ansluten till en AI-tjänst.</p></section>
+  <section id="liveView" class="panel hidden"><div class="section-title"><h3>Live</h3><span class="muted">PERFORMANCE MODE</span></div><p>Här bygger vi setlistor, ljudbyten, splits, layers och scenfunktioner.</p></section>
+  <div class="footer">MUSE is an evolving instrument · Your ideas stay yours</div>
+</div>
+<script>
+let ctx=null, master=null, octave=3, voices=new Map();
+const $=id=>document.getElementById(id);
+function initAudio(){if(!ctx){ctx=new (window.AudioContext||window.webkitAudioContext)();master=ctx.createGain();master.gain.value=Number($('volume').value);master.connect(ctx.destination)}if(ctx.state==='suspended')ctx.resume();$('audioStatus').textContent='● AUDIO ACTIVE'}
+function noteOn(midi,key){initAudio();if(voices.has(midi))return;const now=ctx.currentTime,osc=ctx.createOscillator(),filter=ctx.createBiquadFilter(),gain=ctx.createGain();osc.type=$('wave').value;osc.frequency.value=440*Math.pow(2,(midi-69)/12);filter.type='lowpass';filter.frequency.value=Number($('cutoff').value);filter.Q.value=.8;gain.gain.setValueAtTime(.0001,now);gain.gain.linearRampToValueAtTime(Number($('volume').value),now+Number($('attack').value));osc.connect(filter);filter.connect(gain);gain.connect(master);osc.start();voices.set(midi,{osc,gain,key});if(key)key.classList.add('down')}
+function noteOff(midi){const v=voices.get(midi);if(!v||!ctx)return;const now=ctx.currentTime;v.gain.gain.cancelScheduledValues(now);v.gain.gain.setTargetAtTime(.0001,now,Math.max(.015,Number($('release').value)/5));v.osc.stop(now+Number($('release').value)+.08);if(v.key)v.key.classList.remove('down');voices.delete(midi)}
+const white=[0,2,4,5,7,9,11,12,14,16,17,19,21,23,24],black=[1,3,6,8,10,13,15,18,20,22];
+function buildKeys(){const k=$('keyboard');k.innerHTML='';const start=12*(octave+1);white.forEach((n,i)=>{const b=document.createElement('button');b.className='key';b.textContent=['C','D','E','F','G','A','B'][i%7];b.dataset.note=start+n;b.addEventListener('pointerdown',e=>{e.preventDefault();b.setPointerCapture(e.pointerId);noteOn(Number(b.dataset.note),b)});['pointerup','pointercancel','lostpointercapture'].forEach(ev=>b.addEventListener(ev,()=>noteOff(Number(b.dataset.note))));k.appendChild(b)});black.forEach(n=>{const before=white.filter(x=>x<n).length-1;const b=document.createElement('button');b.className='key black';b.style.left=`calc(${(before+1)*100/15}% - 3.55%)`;b.dataset.note=start+n;b.addEventListener('pointerdown',e=>{e.preventDefault();b.setPointerCapture(e.pointerId);noteOn(Number(b.dataset.note),b)});['pointerup','pointercancel','lostpointercapture'].forEach(ev=>b.addEventListener(ev,()=>noteOff(Number(b.dataset.note))));k.appendChild(b)})}
+$('startAudio').onclick=initAudio;$('volume').oninput=e=>{if(master)master.gain.setTargetAtTime(Number(e.target.value),ctx.currentTime,.03)};$('cutoff').oninput=e=>voices.forEach(v=>{v.gain.context;});$('octDown').onclick=()=>{octave=Math.max(1,octave-1);$('octave').textContent='OCTAVE '+octave;buildKeys()};$('octUp').onclick=()=>{octave=Math.min(6,octave+1);$('octave').textContent='OCTAVE '+octave;buildKeys()};
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===t));['play','create','ai','live'].forEach(v=>$(v+'View').classList.toggle('hidden',v!==t.dataset.tab))});
+document.querySelectorAll('[data-chord]').forEach(b=>b.onclick=()=>{const roots={C:[60,64,67],Am:[57,60,64],F:[53,57,60],G:[55,59,62]};roots[b.dataset.chord].forEach(n=>noteOn(n));setTimeout(()=>roots[b.dataset.chord].forEach(noteOff),850)});
+$('develop').onclick=()=>{const idea=$('idea').value.toLowerCase();let msg='Prova Cmaj7 – Am7 – Dm7 – G7 för en varm soulkänsla.';if(idea.includes('mörk')||idea.includes('dramat'))msg='Prova Am – F – Dm – E7 för en mörkare, mer dramatisk känsla.';else if(idea.includes('funk'))msg='Prova Cm7 – F9 – Gm7 – F9. Lägg ett kort, rytmiskt komp.';else if(idea.includes('pop'))msg='Prova C – G/B – Am – F för en klassisk poprörelse.';$('suggestion').textContent=msg+' (Demo-förslag – ännu ingen AI-analys.)'};
+buildKeys();
+</script>
+</body></html>
